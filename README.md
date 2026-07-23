@@ -26,7 +26,7 @@ The goal was to build an **end-to-end analytics pipeline** — starting from raw
 ## 🔄 Project Workflow
 
 ### 1. Data Collection
-- Used the **Global Superstore dataset (~50K+ records)**
+- Used the **Global Superstore dataset (~50K+ records)**   -> https://www.kaggle.com/datasets/abbas829/global-superstore-sales-dataset
 - Contains orders, customers, products, sales, profit, and discount details
 
 ---
